@@ -2,12 +2,12 @@ cask "claude-code-punctilio" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  # Anthropic uploaded this release at 2026-12-16T22:29:35.107809Z
-  version "2.1.351"
-  sha256 arm:          "0f19a841eeb28706d4264421655fdf2a456d256ec2f3a154ee7f0bce0171634c",
-         x86_64:       "28fc772f11e3ca5e3f55a77067f1ddfdd4b388318c67daaad0f3fc835dd5940c",
-         arm64_linux:  "32892dd1415644a5d5ddf9ff3ff0a362ae8f33d93f35a6bbd01abbe520e3b8d9",
-         x86_64_linux: "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850"
+  # Anthropic uploaded this release at 2026-12-18T17:16:03.784375Z
+  version "2.1.353"
+  sha256 arm:          "c4b5965ddbc5a048f030e4a4ffc7afe572c85de113ecaf26f1ed1dbe2b125de5",
+         x86_64:       "3584f9a715d2de3bdcd79a77b593cf44031df376fca2add271a1bb6c1ecfa8f7",
+         arm64_linux:  "c0a351036fc325af165946ea617f801764388bfa24adf211f778fcbcefb5b75c",
+         x86_64_linux: "6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399"
 
   url "https://downloads.claude.ai/claude-code-releases/#{version}/#{os}-#{arch}/claude"
   name "Claude Code"
